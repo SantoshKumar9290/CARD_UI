@@ -1,0 +1,83 @@
+@import '../../colors.scss';
+
+%flexCont {
+    display: flex;
+        align-items: baseline;
+        gap: 1%;
+        margin: 16px 0px;
+
+        & > * {
+            width: 16%;
+        }
+}
+
+.container {
+    font-family: 'Montserrat';
+    font-weight: 14px;
+    border: 1px solid $blue;
+    border-radius: 4px;
+    position: relative;
+    padding: 16px;
+    margin: 8px;
+    margin-top: 32px;
+
+    .heading{
+        position: absolute;
+        color: $white;
+        font-size: 18px;
+        font-weight: 600;
+        padding: 2px 8px;
+        background-color: $blue;
+        top: -16px;
+        left: 16px;
+    }
+
+    .flexBox{
+        @extend %flexCont;
+    }
+
+    .flexBox2{
+        @extend %flexCont;
+        justify-content: space-between;
+        gap: 1%;
+        & > * {
+            width: 49.5%;
+        }
+
+        & > table {
+            thead{
+                background: lightsteelblue;
+           }
+            tr {
+                th:first-child, td:first-child {
+                    width: 52%;
+                }
+                th:nth-child(4), td:nth-child(4){
+                    width: 6%;
+                }
+            }
+        }
+    }
+    .addRowDiv{
+        display: flex;
+        justify-content: flex-end;
+    }
+    .btnDiv{
+        margin: 12px 0;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        gap: 12px;
+    }
+
+    & > table:last-child {
+        margin-top: 16px;
+        thead{
+            background-color: lightsteelblue;
+            color: $blue;
+        }
+    }
+    .lastTd{
+        vertical-align: bottom;
+    }
+}

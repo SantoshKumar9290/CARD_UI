@@ -1,0 +1,16 @@
+.checkBox{
+    display: flex;
+    gap: 8px;
+    font-size: 16px;
+    align-items: center;
+    font-weight: 600;
+
+    input{
+        height: 16px;
+        width: 16px;
+    }
+
+    input:disabled{
+        cursor: not-allowed;
+    }
+}

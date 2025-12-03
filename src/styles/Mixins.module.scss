@@ -1,0 +1,349 @@
+@import '../styles/colors.scss';
+
+%shared {
+    font-size: 11px;
+    font-weight: 600;
+    position: fixed;
+    z-index: 999;
+    top: 16.8%;
+    right: 8px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding: 2px 8px;
+    background: #ded4c2;
+    border-radius: 4px;
+}
+
+.container {
+    max-width: 1340px !important;
+}
+
+.titleText {
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 41px;
+    color: $white;
+    margin-bottom: 20px;
+}
+
+//Login Page
+
+.scrollText {
+    white-space: nowrap;
+    width: 100%; 
+    background-color: #f2f2f2;
+    color: black;
+    overflow: hidden;
+    display: block;
+    margin-top: 10px;
+}
+
+.scrollTextInfo {
+    display: inline-block;
+    white-space: nowrap;
+    position: relative;
+    animation: marquee 170s linear infinite;
+    text-overflow: ellipsis;
+}
+
+
+.scrollText h5 {
+    margin: 0 20px 0 0;
+    padding: 0 0 0 14px;
+    color: #2c2c2c;
+    font-size: 16px;
+    line-height: 35px;
+    font-weight: 500;
+    position: relative;
+}
+.scrollText h5 span{
+    color: red;
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(10%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+
+
+.mainContainer {
+    .loginrightImg {
+        object-fit: contain;
+    }
+
+    .regImage {
+        background: url('../../public/images/Login1-BG.png') no-repeat 98% center;
+        background-size: cover;
+    }
+
+    .loginBody {
+        margin: 30px 0;
+
+        .InputStyle {
+            label {
+                color: $black !important;
+            }
+        }
+    }
+}
+
+.LoginMargin {
+    margin: 20px 0 30px;
+
+    .LoginPage {
+        background: url('../../public/images/Card-Header-BG.png') no-repeat center;
+        background-size: cover;
+        color: white;
+        max-width: 1500px;
+    }
+
+    .loginRadio {
+        font-size: 21px;
+    }
+
+    .Login-rightGrd {
+        align-items: center;
+        justify-content: center;
+
+        span {
+            display: block !important;
+        }
+    }
+}
+
+//mainreceiptContainer
+.mainreceiptContainer {
+    background: $white;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid $Bluish;
+    position: relative;
+}
+
+.refreshCon {
+    display: flex;
+    float: right;
+    background: #074d7b;
+    padding: 10px 15px;
+    border-radius: 5px;
+
+    .refreshBtn {
+        background: red !important;
+        width: 21px;
+        height: 20px;
+        padding: 7px 0px;
+        border-radius: 15px;
+        text-align: center;
+        font-size: 12px;
+        line-height: 1.42857;
+    }
+
+    p {
+        padding-left: 3px;
+        font-size: 13px;
+        color: $white;
+        font-family: "Noto Sans";
+        font-weight: 600;
+    }
+
+    .refreshIcon {
+        position: relative;
+        display: block;
+        z-index: 999;
+        margin: 3px;
+        // animation: animName 1s linear infinite;
+    }
+
+    @keyframes animName {
+        0% {
+            transform: rotate(0deg);
+        }
+
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+
+    .grBtn {
+        background: #0be40b !important;
+        border: 2px solid white;
+    }
+
+    .orBtn {
+        position: absolute;
+        background: #f9f9fb !important;
+    }
+}
+
+.deviceStatusAction {
+    @extend %shared;
+    // margin-top: 20px;
+}
+
+.startekStatus {
+    @extend %shared;
+    right: 15%;
+    // margin-top: 20px;
+}
+
+.IrisStatus {
+    @extend %shared;
+    right: 30%;
+    // margin-top: 20px;
+}
+
+.greenSignal {
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background: #0be40b !important;
+}
+
+.redSignal {
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background-color: red;
+}
+
+.retryBtn {
+    cursor: pointer;
+}
+
+.searchBar {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    border: 2px solid #6096BA;
+    border-radius: 0px 8px 8px 0px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.22);
+    height: 35px;
+}
+
+.searchBarInput {
+    flex-grow: 10;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    padding: 5px;
+}
+
+.searchdropdown {
+    width: 80% !important;
+}
+
+.ListviewMain {
+    text-align: center;
+
+    .actionbtn {
+        vertical-align: middle;
+        cursor: pointer;
+        position: relative;
+
+        .tooltiptext {
+            visibility: hidden;
+            width: auto;
+            background-color: white;
+            color: $titlecolor;
+            border: 2px solid $titlecolor;
+            text-align: center;
+            border-radius: 5px;
+            padding: 2px 5px;
+            font-size: 12px;
+            position: absolute;
+            z-index: 1;
+            margin: 20px;
+            font-weight: 700;
+        }
+
+        .refTooltip {
+            margin: 28px 20px 0 !important;
+        }
+
+        .homeText {
+            top: -3px !important;
+            right: -54px !important;
+        }
+
+        .slotTooltip {
+            width: 95px !important;
+        }
+    }
+
+    .singleIcon {
+        float: right;
+        margin-right: 5px;
+    }
+
+    .singleEditIcon {
+        float: left;
+        margin-right: 10px;
+    }
+
+    .actionbtn:hover .tooltiptext {
+        visibility: visible;
+    }
+
+    .reportIcon {
+        margin: 0 auto !important;
+        display: block;
+    }
+
+    .actionItem {
+        display: grid;
+        cursor: pointer !important;
+
+        span {
+            font-family: "Noto Sans", sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            padding: 3px 0;
+            object-fit: cover;
+
+        }
+    }
+
+}
+
+.crossIcon {
+    background: red;
+    color: $NavbarTextColor;
+    fill: aliceblue;
+    border-radius: 50%;
+    padding: 5px;
+    width: 25px;
+    height: 25px;
+}
+
+.checkMarkIcon {
+    background: green;
+    color: $NavbarTextColor;
+    fill: aliceblue;
+    border-radius: 50%;
+    padding: 5px;
+    width: 25px;
+    height: 25px;
+}
+
+.alignCenter {
+    text-align: center;
+}
+
+.actionItems {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+
+    &>* {
+        cursor: pointer;
+    }
+}

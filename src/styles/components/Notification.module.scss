@@ -1,0 +1,58 @@
+@import "../colors";
+
+.container {
+    width: 100%;
+    height: auto;
+    position: fixed;
+    z-index: 9999999;
+    top: 0;
+    // height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Black w/ opacity */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+}
+
+
+.Messagebox {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 1rem;
+    background-color: #DDE9F0;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-right: 2px solid #274c77;
+    border-left: 2px solid #274c77;
+    border-bottom: 2px solid #274c77;
+    animation: growDown 500ms ease-in;
+    // animation: growUp 500ms ease-out;
+}
+
+@keyframes growDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-100px)
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
+
+.MessageInnerContainer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    width: 100%;
+    // border: 2px solid #274c77;
+}

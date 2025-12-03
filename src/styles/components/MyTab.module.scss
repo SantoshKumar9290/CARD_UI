@@ -1,0 +1,91 @@
+@import "../colors";
+
+
+.tabContainer {
+    // background-color: yellow;
+    background-color: #f1f3f6;
+    height: 77px;
+    display: flex;
+    align-items: flex-end;
+}
+.VtabContainer {
+    background-color: #f1f3f6;
+    height: 100%;
+    padding-top: 150%;
+    align-items: flex-end;
+    display: flex;
+    flex-direction: column;
+    align-items: self-end;
+    justify-content: flex-start;
+}
+.SingleTab {
+    width: max-content;
+    height: max-content;
+    padding: 6px 8px 6px 8px;
+    margin-right: 10px;
+    background-color: lightgray;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-color: grey;
+    font-family: "Noto Sans";
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: inset;
+    // box-shadow: 2px 5px 16px 6px rgba(0, 0, 0, 0.05);
+    // box-shadow: 0px -70px 73px 22px rgba(0, 0, 0, 0.1);
+}
+
+.VSingleTab {
+    width: max-content;
+    height: max-content;
+    padding: 10px 8px 10px 8px;
+    background-color: lightgray;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-color: grey;
+    margin-bottom: 10px;
+    font-family: "Noto Sans";
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: inset;
+    writing-mode:vertical-lr;
+    transform: rotate(180deg)
+    // box-shadow: 2px 5px 16px 6px rgba(0, 0, 0, 0.05);
+    // box-shadow: 0px -70px 73px 22px rgba(0, 0, 0, 0.1);
+}
+ 
+
+
+@media (max-width: 767px) {
+    .tabContainer {
+        padding-top: 25px;
+        padding-bottom: 40px;
+        display: -webkit-inline-box;
+        position: sticky;
+        width: auto;
+        height: 60px;
+    }
+
+    .SingleTab {
+        display: block;
+        padding: 10px 32px;
+        font-size: 13px;
+        font-family: "Noto Sans";
+        font-weight: 500;
+    }
+
+}
+
+@media (min-width: 768px) and (max-width: 1179px){
+    .tabContainer {
+        height: 50px;
+    }
+}
+
+@media (min-width: 320px) and (max-width: 575px) {
+    .tabContainer {
+        margin-top: 30px;
+    }
+}

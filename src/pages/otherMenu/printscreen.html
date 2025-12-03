@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+        crossorigin="anonymous"></script>
+    <title>Print</title>
+    <style>
+        table {
+            font-family: arial, sans-serif;
+            border-collapse: collapse;
+            width: 93%;
+            text-align: center;
+            margin-left: 3.5%;
+            overflow: scroll;
+            border-radius: 18px 18px 18px 18px;
+        }
+
+        .wrapper {
+            border: 2px solid black;
+            margin: 20px;
+            width: 100%;
+        }
+
+        td,
+        th {
+            border: 2px solid #B2B2B266;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #5692B4;
+            color: #ffff;
+            font-size: 15px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #F9F9F9;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="mx-5">
+        <div>
+            <div style="text-align:center;">
+                <Image src="../../../public/images/registericon.png" alt="" width='30%'></img>
+            </div>
+            <div style="border: 2px solid #2279C5; margin-top: 30px; width:93% ;margin-left: 20px">
+                <div class="row" style="padding-left: 10px;">
+                    <div class="col-md-3" style="margin-top: -15px; ">
+                        <h4 style="background-color: #274C77; color: white;height:33px; width:330px; "
+                            class="text-center">Public Data Entry
+                            (PDE)</h4>
+                    </div>
+                    <div class="col-md-9"></div>
+                </div>
+                <div class="row mt-4 ">
+                    <div class="col-md-10 d-flex justify-content-between" style="margin-left: 16px;">
+                        <p class="ml-4"
+                            style="justify-content: center; display: flex; font-weight: 500; line-height: 25px;">
+                            <span style="font-weight: 500; line-height: 25px">App ID: <b>23329794</b></span> <span
+                                style="padding-left: 20px; font-weight: 500; line-height: 25px;">App ID:
+                                <b>23329794</b></span> <span
+                                style=" font-weight: 500; padding-left: 20px; line-height: 25px;">SRO Code:
+                                <b>617 SRO</b></span> <span
+                                style="font-weight: 500; padding-left: 20px; line-height: 25px;">Name:
+                                <b>Kankipadu District</b></span> <span
+                                style="  font-weight: 500; padding-left: 20px; line-height: 25px;">Name:
+                                <b>Krishna</b></span>
+                        </p>
+                    </div>
+                    <div class="col-md-2"></div>
+                </div>
+            </div>
+            <div style="border: 2px solid#2279C5 ; margin-top: 30px; width:93%; margin-left: 20px">
+                <div class="row" style="padding-left: 10px;">
+                    <div class="col-md-3" style="margin-top: -15px; ">
+                        <h4 style="background-color: #274C77; color: white;height: 33px; width:236px; "
+                            class="text-center">Document Details</h4>
+                    </div>
+                    <div class="col-md-9"></div>
+                </div>
+                <div class="row mt-4 ">
+                    <div class="col-md-10 d-flex justify-content-between" style="margin-left: 16px;">
+                        <p class="ml-4"
+                            style="justify-content: center; display: flex; font-weight: 500; line-height: 25px;"> <span
+                                style=" font-weight: 500; line-height: 30px;">Trans ID: <b>AP23329724354294</b< /span>
+                                    <span style="padding-left: 20px; font-weight: 500; line-height: 25px;">App ID:
+                                        <b>23329794</b></span> <span
+                                        style=" font-weight: 500; padding-left: 20px; line-height: 25px;">Doc Nature:
+                                        <b>Sale- Sale Deed </b></span> <span
+                                        style=" font-weight: 500; padding-left: 20px; line-height: 25px;">Name:
+                                        <b>Kankipadu District</b></span> <span
+                                        style=" font-weight: 500; padding-left: 20px; line-height: 25px;"><br>Date of
+                                        Stamp Purchased:<b>02/12/2016</b></span> <span
+                                        style=" font-weight: 500; padding-left: 20px; line-height: 25px;">Date of
+                                        Execution: <b>02/12/2016</b></span></p>
+                    </div>
+                    <div class="col-md-2"></div>
+                </div>
+            </div>
+            <div style="border: 2px solid #2279C5; margin-top: 30px; width:93%; margin-left: 20px">
+                <div class="row" style="padding-left: 10px;">
+                    <div class="col-md-3" style="margin-top: -15px;">
+                        <h4 style="background-color: #274C77; color: white; height: 33px; width: 158px;"
+                            class="text-center">Seller Details</h4>
+                    </div>
+                    <div class="col-md-9"></div>
+                </div>
+                <div style="margin:20px 0;" class="table-responsive">
+                    <table class="mb-4 mt-2">
+                        <thead>
+                            <tr style="background-color: #5692B4;color: #ffff; font-size: 15px;line-height: 0px;">
+                                <th style="padding: 23px;">SL.No.</th>
+                                <th style="padding: 23px;">Name</th>
+                                <th style="padding: 23px;">Age</th>
+                                <th style="padding: 23px;">Relation Name</th>
+                                <th style="padding: 23px;">Address</th>
+                            </tr>
+                        </thead>
+                        <tbody style="line-height: 2px; font-size: 13px;">
+                            <tr>
+                                <td style="padding: 23px;">1</td>
+                                <td>M. Vudimudi Ravi </td>
+                                <td>27</td>
+                                <td>S/O M. Chennoju Surya Narayana</td>
+                                <td>1-12-1/B, Kirlampudi Layout,Andhra Pradesh - 530003</td>
+
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">2</td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    3
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    4
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    5
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    6
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    7
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    8
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div style="border: 2px solid #2279C5; margin-top: 30px; width:93%;margin-left: 20px">
+                <div class="row" style="padding-left: 10px;">
+                    <div class="col-md-3" style="margin-top: -15px;">
+                        <h4 style="background-color: #274C77; color: white; height: 33px; width:158px;"
+                            class="text-center">Buyer Details</h4>
+                    </div>
+                    <div class="col-md-9"></div>
+                </div>
+                <div style="margin:20px 0;" class="table-responsive">
+                    <table class="mb-4 mt-2">
+                        <thead>
+                            <tr style="background-color: #5692B4;color: #ffff; font-size: 15px;line-height: 0px;">
+                                <th style="padding: 23px;">SL.No.</th>
+                                <th style="padding: 23px;">Name</th>
+                                <th style="padding: 23px;">Age</th>
+                                <th style="padding: 23px;">Relation Name</th>
+                                <th style="padding: 23px;">Address</th>
+                            </tr>
+                        </thead>
+                        <tbody style="line-height: 2px; font-size: 13px;">
+                            <tr>
+                                <td style="padding: 23px;">
+                                    1
+                                </td>
+                                <td>M. Vudimudi Ravi Teja</td>
+                                <td>27</td>
+                                <td>S/O M. Chennoju Surya Narayana</td>
+                                <td>1-12-1/B, Kirlampudi Layout,Andhra Pradesh - 530003</td>
+
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    2
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    3
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    4
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    5
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    6
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div style="border: 2px solid #2279C5; margin-top: 30px;width:93%;margin-left: 20px">
+                <div class="row" style="padding-left: 10px;">
+                    <div class="col-md-3" style="margin-top: -15px;">
+                        <h4 style="background-color: #274C77; color: white; height: 33px; width: 248px;"
+                            class="text-center">Representative Details</h4>
+                    </div>
+                    <div class="col-md-9"></div>
+                </div>
+                <div style="margin:20px 0;" class="table-responsive">
+                    <table style="border-radius: 4px;" class="mb-4 mt-2">
+                        <thead>
+                            <tr style="background-color: #5692B4;color: #ffff; font-size: 15px;line-height: 0px;">
+                                <th style="padding: 23px;">SL.No.</th>
+                                <th style="padding: 23px;">Name</th>
+                                <th style="padding: 23px;">Age</th>
+                                <th style="padding: 23px;">Relation Name</th>
+                                <th style="padding: 23px;">Address</th>
+                            </tr>
+                        </thead>
+                        <tbody style="line-height: 2px; font-size: 13px;">
+                            <tr>
+                                <td style="padding: 23px;">
+                                    1
+                                </td>
+                                <td>M. Vudimudi Ravi Teja</td>
+                                <td>27</td>
+                                <td>S/O M. Chennoju Surya Narayana</td>
+                                <td>1-12-1/B, Kirlampudi Layout,Andhra Pradesh - 530003</td>
+
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    2
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    3
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    4
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    5
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 23px;">
+                                    6
+                                </td>
+                                <td>K. Malladi Ramana</td>
+                                <td>43 </td>
+                                <td>S/O K. Ramaraju </td>
+                                <td>4-4543/43, Kankipadu,Andhra Pradesh - 521151</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div>
+                <div style="text-align:center;">
+                    <Image src=" C:\Users\Prasanna\Downloads\registericon.png" alt="" width='30%'></img>
+                </div>
+                <div class="w-25 text-center p-1 my-3 mx-auto" style="background-color: #274C77; color: #FFFFFF;">
+                    <strong>
+                        Public Data Entry (PDE)
+                    </strong>
+                </div>
+                <div class="d-flex justify-content-center float-end">
+                    <span class="px-2">App ID: <strong class="fw-bolder">23329794</strong></span>&ensp;
+                    <span class="px-2"></span>SRO Code: <strong class="fw-bolder">617</strong></span>&ensp;
+                    <span class="px-2"></span>SRO Name: <strong class="fw-bolder">Kankipadu</strong></span>&ensp;
+                    <span class="px-2"></span>District Name: <strong class="fw-bolder">Krishna</strong></span>&ensp;
+                </div>
+            </div>
+            <div class="wrapper" style=" border: 2px solid #2279C5; width: 93%; ">
+                <div class="row" style="padding-left: 10px;">
+                    <div class="col-md-3" style="margin-top: -15px; ">
+                        <h4 style="background-color: #274C77; color: white; " class="text-center">Details of the
+                            property</h4>
+                    </div>
+                    <div class="table-responsive my-4">
+                        <table class="mb-4 mt-2">
+                            <thead>
+                                <tr>
+                                    <th>SL. No.</th>
+                                    <th>Village/Town/Boundaries</th>
+                                    <th>Door/flat/Plot</th>
+                                    <th>Land Use</th>
+                                    <th>Market Value</th>
+                                    <th>Unit Cost</th>
+
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td style="text-align: start;">Rajahmundry <br>
+                                        Type of Local Body:<br>
+                                        North: Common Wall of Unit No. S-4<br>
+                                        South: Open Space (On Road Side)<br>
+                                        West: Open Space<br>
+                                        East: Main Entrance, Common Corridor & Stair Case</td>
+                                    <td>Plot/Flot No: 234</td>
+
+                                    <td>DRY LAND(A) <br>
+                                        [ (A)]</td>
+                                    <td>1240000</td>
+                                    <td>3250000</td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td style="text-align: start;">Rajahmundry <br>
+                                        Type of Local Body:<br>
+                                        North: Common Wall of Unit No. S-4<br>
+                                        South: Open Space (On Road Side)<br>
+                                        West: Open Space<br>
+                                        East: Main Entrance, Common Corridor & Stair Case</td>
+                                    <td>Plot/Flot No: 234</td>
+
+                                    <td>DRY LAND(A) <br>
+                                        [ (A)]</td>
+                                    <td>1240000</td>
+                                    <td>3250000</td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td style="text-align: start;">Rajahmundry <br>
+                                        Type of Local Body:<br>
+                                        North: Common Wall of Unit No. S-4<br>
+                                        South: Open Space (On Road Side)<br>
+                                        West: Open Space<br>
+                                        East: Main Entrance, Common Corridor & Stair Case</td>
+                                    <td>Plot/Flot No: 234</td>
+                                    <td>DRY LAND(A) <br>
+                                        [ (A)]</td>
+                                    <td>1240000</td>
+                                    <td>3250000</td>
+                                </tr>
+                                <tr>
+                                    <td>4</td>
+                                    <td style="text-align: start;">Rajahmundry <br>
+                                        Type of Local Body:<br>
+                                        North: Common Wall of Unit No. S-4<br>
+                                        South: Open Space (On Road Side)<br>
+                                        West: Open Space<br>
+                                        East: Main Entrance, Common Corridor & Stair Case</td>
+                                    <td>Plot/Flot No: 234</td>
+                                    <td>DRY LAND(A) <br>
+                                        [ (A)]</td>
+                                    <td>1240000</td>
+                                    <td>3250000</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="table-responsive"
+                        style="color: #274C77;font-weight: 600;line-height: 21px; margin-left: 3.5%;width: 93%;"
+                        class="my-2">
+                        Structure Details</div>
+                    <table class="mb-4 mt-2">
+                        <thead>
+                            <tr>
+                                <th>SL. No.</th>
+                                <th>Floor No.</th>
+                                <th>Structure Type</th>
+                                <th>Plinth(sq. feets)</th>
+                                <th>Stage of Cons.</th>
+                                <th>Age</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>1st Floor</td>
+                                <td>RCC</td>
+                                <td>2,200 Sq ft</td>
+                                <td>Under Construction</td>
+                                <td>2</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>1st Floor</td>
+                                <td>RCC</td>
+                                <td>2,200 Sq ft</td>
+                                <td>Under Construction</td>
+                                <td>2</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>1st Floor</td>
+                                <td>RCC</td>
+                                <td>2,200 Sq ft</td>
+                                <td>Under Construction</td>
+                                <td>2</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>1st Floor</td>
+                                <td>RCC</td>
+                                <td>2,200 Sq ft</td>
+                                <td>Under Construction</td>
+                                <td>2</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>1st Floor</td>
+                                <td>RCC</td>
+                                <td>2,200 Sq ft</td>
+                                <td>Under Construction</td>
+                                <td>2</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="table-responsive"
+                        style="color: #274C77; font-weight: 600;line-height: 21px;margin-left: 4.5%; width: 93%"
+                        class="my-2">
+                        Rural - Schedule 1</div>
+                    <table class="mb-4 mt-2">
+                        <thead>
+                            <tr>
+                                <th>SL. No.</th>
+                                <th>Village/Town/Boundaries</th>
+                                <th>Door/flat/Plot</th>
+                                <th>Land Use</th>
+                                <th>Market Value</th>
+                                <th>Unit Cost</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td style="text-align: start;">Rajahmundry <br>
+                                    Type of Local Body:<br>
+                                    North: Common Wall of Unit No. S-4<br>
+                                    South: Open Space (On Road Side)<br>
+                                    West: Open Space<br>
+                                    East: Main Entrance, Common Corridor & Stair Case</td>
+                                <td>Plot/Flot No: 234</td>
+
+                                <td>DRY LAND(A) <br>
+                                    [ (A)]</td>
+                                <td>1240000</td>
+                                <td>3250000</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td style="text-align: start;">Rajahmundry <br>
+                                    Type of Local Body:<br>
+                                    North: Common Wall of Unit No. S-4<br>
+                                    South: Open Space (On Road Side)<br>
+                                    West: Open Space<br>
+                                    East: Main Entrance, Common Corridor & Stair Case</td>
+                                <td>Plot/Flot No: 234</td>
+
+                                <td>DRY LAND(A) <br>
+                                    [ (A)]</td>
+                                <td>1240000</td>
+                                <td>3250000</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td style="text-align: start;">Rajahmundry <br>
+                                    Type of Local Body:<br>
+                                    North: Common Wall of Unit No. S-4<br>
+                                    South: Open Space (On Road Side)<br>
+                                    West: Open Space<br>
+                                    East: Main Entrance, Common Corridor & Stair Case</td>
+                                <td>Plot/Flot No: 234</td>
+
+                                <td>DRY LAND(A) <br>
+                                    [ (A)]</td>
+                                <td>1240000</td>
+                                <td>3250000</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td style="text-align: start;">Rajahmundry <br>
+                                    Type of Local Body:<br>
+                                    North: Common Wall of Unit No. S-4<br>
+                                    South: Open Space (On Road Side)<br>
+                                    West: Open Space<br>
+                                    East: Main Entrance, Common Corridor & Stair Case</td>
+                                <td>Plot/Flot No: 234</td>
+
+                                <td>DRY LAND(A) <br>
+                                    [ (A)]</td>
+                                <td>1240000</td>
+                                <td>3250000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div>
+                <div style="text-align:center;">
+                    <Image src=" C:\Users\Prasanna\Downloads\registericon.png" alt="" width='30%'></img>
+                </div>
+                <div class="w-25 text-center p-1 my-3 mx-auto" style="background-color: #274C77; color: #FFFFFF;">
+                    <strong>Public Data Entry (PDE)</strong>
+                </div>
+                <div class="d-flex justify-content-center float-end">
+                    <span class="px-2">App ID: <strong class="fw-bolder">23329794</strong></span>&ensp;
+                    <span class="px-2"></span>SRO Code: <strong class="fw-bolder">617</strong></span>&ensp;
+                    <span class="px-2"></span>SRO Name: <strong class="fw-bolder">Kankipadu</strong></span>&ensp;
+                    <span class="px-2"></span>District Name: <strong class="fw-bolder">Krishna</strong></span>&ensp;
+                </div>
+            </div>
+            <div class="wrapper" style=" border: 2px solid #2279C5; width: 93%;">
+                <div class="row" style="padding-left: 10px;">
+                    <div class="col-md-3" style="margin-top: -15px; margin-left: 10px; ">
+                        <h4 style="background-color: #274C77; color: white; margin-left: 3.5px; " class="text-center">
+                            View CDMA</h4>
+                    </div>
+                    <div style="color: #274C77; font-weight: 600;line-height: 21px;margin-left: 6.5%;width: 93% "
+                        class="my-2">
+                        <h2>Urban</h2>
+                    </div>
+                    <div
+                        style="border: 1px solid #2279c5; padding: 10px; margin-left: 6.5%; border-radius: 8px; margin-right: 10px;">
+                        Jurisdiction</div>
+                    <div style="border: 1px solid #2279c5; padding: 10px; border-radius: 8px;  margin-right: 10px;">
+                        Village Name</div>
+                    <div style="border: 1px solid #2279c5; padding: 10px; border-radius: 8px;  margin-right: 10px;">PTIN
+                        Number</div>
+                    <div class="table-responsive" style="width:93%; margin-left: 3.5%;">
+                        <table class="mb-4 mt-2">
+                            <thead>
+                                <tr>
+                                    <th rowspan="2">Assessment/PTIN No.</th>
+                                    <th rowspan="2">Door No.</th>
+                                    <th rowspan="2">Property Address</th>
+                                    <th rowspan="2">Locality Name</th>
+                                    <th rowspan="2">Revenue Ward</th>
+                                    <th rowspan="2">Revenue Number</th>
+                                    <th rowspan="2">Owner Name</th>
+                                    <th colspan="3">Owner Details</th>
+                                    <th rowspan="2">Market Value</th>
+                                    <th rowspan="2">Application No.</th>
+                                </tr>
+                                <tr>
+                                    <th>Plinth Area</th>
+                                    <th>Total Property Tax Due</th>
+                                    <th>Registration Value</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>2322</td>
+                                    <td>123/A</td>
+                                    <td>Property Address</td>
+                                    <td>Locality Name</td>
+                                    <td>Revenue Ward</td>
+                                    <td>123455</td>
+                                    <td>Naidu</td>
+                                    <td>123</td>
+                                    <td>Tax Due</td>
+                                    <td>123</td>
+                                    <td>123</td>
+                                    <td>123</td>
+                                </tr>
+                                <tr>
+                                    <td>2322</td>
+                                    <td>123/A</td>
+                                    <td>Property Address</td>
+                                    <td>Locality Name</td>
+                                    <td>Revenue Ward</td>
+                                    <td>123455</td>
+                                    <td>Naidu</td>
+                                    <td>123</td>
+                                    <td>Tax Due</td>
+                                    <td>123</td>
+                                    <td>123</td>
+                                    <td>123</td>
+                                </tr>
+                                <tr>
+                                    <td>2322</td>
+                                    <td>123/A</td>
+                                    <td>Property Address</td>
+                                    <td>Locality Name</td>
+                                    <td>Revenue Ward</td>
+                                    <td>123455</td>
+                                    <td>Naidu</td>
+                                    <td>123</td>
+                                    <td>Tax Due</td>
+                                    <td>123</td>
+                                    <td>123</td>
+                                    <td>123</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div></div>
+            <div class="wrapper" style=" border: 2px solid #2279C5; width: 93%;">
+                <div class="row" style="padding-left: 10px;">
+                    <div class="col-md-3" style="margin-top: -15px; margin-left: 10px; ">
+                        <h4 style="background-color: #274C77; color: white; margin-left: 3.5px; " class="text-center">
+                            View CDMA</h4>
+                    </div>
+                    <div style="color: #274C77; font-weight: 600;line-height: 21px;margin-left: 3.5%;width: 93% "
+                        class="my-2">
+                        <h2>Rural</h2>
+                    </div>
+                    <div
+                        style="border: 1px solid #2279c5; padding: 10px; margin-left: 3.5%; border-radius: 8px; margin-right: 10px;">
+                        SRO Name</div>
+                    <div style="border: 1px solid #2279c5; padding: 10px; border-radius: 8px;  margin-right: 10px;">
+                        Village Name</div>
+                    <div style="border: 1px solid #2279c5; padding: 10px; border-radius: 8px;  margin-right: 10px;">
+                        Survey Number</div>
+                    <div class="table-responsive" style="width:93%;margin-right: 8px; margin-left: 3.5%;">
+                        <table class="mb-4 mt-2">
+                            <thead>
+                                <tr className="">
+                                    <th className="text-center">
+                                        Sur. No.
+                                        <span>వరుస సంఖ్య</span>
+                                    </th>
+                                    <th className="text-center">
+                                        Total Extent
+                                        <span>పూర్తి విస్తీర్ణం</span>
+                                    </th>
+                                    <th className="text-center">
+                                        Land Nature
+                                        <span>భూమి స్వభావం</span>
+                                    </th>
+                                    <th className="text-center">
+                                        Tax<span> </span><br></br>
+                                    </th>
+                                    <th className="text-center">
+                                        Land Class
+                                        <span>భూమి వివరణ</span>
+                                    </th>
+                                    <th className="text-center">
+                                        Khata No.
+                                        <span>ఖాతా నంబరు</span>
+                                    </th>
+                                    <th className="text-center">
+                                        Pattadhar Name
+                                        <span>పట్టాదారు పేరు(తండ్రి/భర్త)</span>
+                                    </th>
+                                    <th className="text-center">
+                                        Occupent Name
+                                        <span>అనుభవదారు పేరు (తండ్రి/భర్త)</span>
+                                    </th>
+                                    <th className=" text-center">
+                                        Occ Ext
+                                        <span>అనుభవ విస్తీర్ణం</span>
+                                    </th>
+                                    <th className=" text-center">
+                                        Enjoyment Nature
+                                        <span>అనుభవ స్వభావం</span>
+                                    </th>
+                                    <th className=" text-center">
+                                        Occupent Father
+                                        <span>అనుభవదారు పేరు (తండ్రి/భర్త)</span>
+                                    </th>
+                                    <th className=" text-center">
+                                        Pattadhar Father
+                                        <span>పట్టాదారు పేరు (తండ్రి/భర్త)</span>
+                                    </th>
+                                    <th rowSpan={2} className=" text-center">
+                                        Village Name <span></span> <br></br>
+                                    </th>
+                                    <th rowSpan={2} className=" text-center">
+                                        Mut Date <span></span><br></br>
+                                    </th>
+                                    <th rowSpan={2} className=" text-center">
+                                        Aadhar No.
+                                        <span>ఆధార్</span>
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>13/1</td>
+                                    <td>0.2000</td>
+                                    <td>0.0000</td>
+                                    <td>0.2000</td>
+                                    <td>పట్టా</td>
+                                    <td>40.00</td>
+                                    <td>పుంజ</td>
+                                    <td>బోరునీరు</td>
+                                    <td>0.2000</td>
+                                    <td>1008</td>
+                                    <td>అన్నపురేడా శివప్రసాద్ రెడ్డి (స్వామి రెడ్డి)</td>
+                                    <td>అన్నపురేడా శివప్రసాద్ రెడ్డి (స్వామి రెడ్డి)</td>
+                                    <td>0.0200</td>
+                                    <td>క్రయం</td>
+                                </tr>
+                                <tr>
+                                    <td>1</td>
+                                    <td>13/1</td>
+                                    <td>0.2000</td>
+                                    <td>0.0000</td>
+                                    <td>0.2000</td>
+                                    <td>పట్టా</td>
+                                    <td>40.00</td>
+                                    <td>పుంజ</td>
+                                    <td>బోరునీరు</td>
+                                    <td>0.2000</td>
+                                    <td>1008</td>
+                                    <td>అన్నపురేడా శివప్రసాద్ రెడ్డి (స్వామి రెడ్డి)</td>
+                                    <td>అన్నపురేడా శివప్రసాద్ రెడ్డి (స్వామి రెడ్డి)</td>
+                                    <td>0.0200</td>
+                                    <td>క్రయం</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div></div>
+            <div class="wrapper" style=" border: 2px solid #2279C5; width: 93%;">
+                <div class="row" style="padding-left: 10px;">
+                    <div class="col-md-4" style="margin-top: -15px; ">
+                        <h4 style="background-color: #274C77; color: white; " class="text-center">Chargeable Value
+                            Details</h4>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="mb-4 mt-2">
+                            <thead>
+                                <tr className="">
+                                    <th>SL.NO.</th>
+                                    <th>Market</th>
+                                    <th>Considarat</th>
+                                    <th>Chargeable Value(Rounded to)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td> 2250000</td>
+                                    <td>2250000</td>
+                                    <td>700</td>
+                                </tr>
+                                <tr>
+                                    <td>1</td>
+                                    <td> 2250000</td>
+                                    <td>2250000</td>
+                                    <td>700</td>
+                                </tr>
+                                <tr>
+                                    <td>1</td>
+                                    <td> 2250000</td>
+                                    <td>2250000</td>
+                                    <td>700</td>
+                                </tr>
+                                <tr>
+                                    <td>1</td>
+                                    <td> 2250000</td>
+                                    <td>2250000</td>
+                                    <td>700</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <div style="text-align:center;">
+                    <Image src=" C:\Users\Prasanna\Downloads\registericon.png" alt="" width='30%'></img>
+                </div>
+                <div class="w-25 text-center p-1 my-3 mx-auto" style="background-color: #274C77; color: #FFFFFF;">
+                    <strong>Public Data Entry (PDE)</strong>
+                </div>
+                <div class="d-flex justify-content-center float-end">
+                    <span class="px-2">App ID: <strong class="fw-bolder">23329794</strong></span>&ensp;
+                    <span class="px-2"></span>SRO Code: <strong class="fw-bolder">617</strong></span>&ensp;
+                    <span class="px-2"></span>SRO Name: <strong class="fw-bolder">Kankipadu</strong></span>&ensp;
+                    <span class="px-2"></span>District Name: <strong class="fw-bolder">Krishna</strong></span>&ensp;
+                </div>
+            </div>
+            <div class="wrapper px-2 " style=" border: 2px solid #2279C5; width: 93%;">
+                <div class="row" style="padding-left:0px;">
+                    <div class="col-md-3" style="margin-top:-15px;">
+                        <h4 style="background-color: #274C77; color: white;" class="text-center">Cash Entry Details</h4>
+                    </div>
+                    <div style="color: #274C77; font-weight: 600;line-height: 21px;margin-left: 4%;width: 93% "
+                        class="my-2">
+                        <h2>Payable Amount Details</h2>
+                    </div>
+                    <table style="margin-top:40px;" class="mb-4 mt-2">
+                        <thead>
+                            <tr>
+                                <th>SL.No.</th>
+                                <th>Stamp Duty</th>
+                                <th>Dificit Duty</th>
+                                <th>User Charge</th>
+                                <th>Registration Fee</th>
+                                <th>Transfer Duty</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>34872947923487</td>
+                                <td>34872947923487</td>
+                                <td>34872947923487</td>
+                                <td>34872947923487</td>
+                                <td>34872947923487</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>29487532987329</td>
+                                <td>79487532987329</td>
+                                <td>29487532987329</td>
+                                <td>79487532987329</td>
+                                <td>79487532987329</td>
+                            </tr>
+                            <td>3</td>
+                            <td>44872947923487</td>
+                            <td>29487532987329</td>
+                            <td>44872947923487</td>
+                            <td>29487532987329</td>
+                            <td>29487532987329</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>59487532987329</td>
+                                <td>59487532987329</td>
+                                <td>59487532987329</td>
+                                <td>59487532987329</td>
+                                <td>59487532987329</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>64872947923487</td>
+                                <td>84872947923487</td>
+                                <td>64872947923487</td>
+                                <td>84872947923487</td>
+                                <td>84872947923487</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>49487532987329</td>
+                                <td>99487532987329</td>
+                                <td>49487532987329</td>
+                                <td>99487532987329</td>
+                                <td>99487532987329</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div style="color: #274C77; font-weight: 600;line-height: 21px;margin-left: 4%;width: 93% "
+                        class="my-2">
+                        <h2>Paid Amount Details</h2>
+                    </div>
+                    <table style="margin-top:10px;" class="mb-4 mt-2">
+                        <thead>
+                            <tr>
+                                <th>SL. No.</th>
+                                <th>Total</th>
+                                <th>Stamp Duty</th>
+                                <th>Challan</th>
+                                <th>Chal</th>
+                                <th>Ba</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>45000</td>
+                                <td>34872947923487</td>
+                                <td>23-2-2021</td>
+                                <td>34872947923487</td>
+                                <td>Bank 1</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>35000</td>
+                                <td>79487532987329</td>
+                                <td>29-4-2021</td>
+                                <td>79487532987329</td>
+                                <td>Bank 1</td>
+                            </tr>
+                            <td>3</td>
+                            <td>40000</td>
+                            <td>24872947923487</td>
+                            <td>19-1-2021</td>
+                            <td>24872947923487</td>
+                            <td>Bank 1</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>42000</td>
+                                <td>59487532987329</td>
+                                <td>16-5-2021</td>
+                                <td>59487532987329</td>
+                                <td>Bank 1</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>45000</td>
+                                <td>84872947923487</td>
+                                <td>12-2-2021</td>
+                                <td>84872947923487</td>
+                                <td>Bank 1</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>32000</td>
+                                <td>99487532987329</td>
+                                <td>21-1-2021</td>
+                                <td>99487532987329</td>
+                                <td>Bank 1</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="wrapper px-2" style=" border: 2px solid #2279C5; width: 93%;">
+                <div class="row" style="padding-left:10px;">
+                    <div class="col-md-3" style="margin-top: -15px; ">
+                        <h4 style="background-color: #274C77; color: white;" class="text-center">Link Document Details
+                        </h4>
+                    </div>
+                    <table style="margin-top:10px;" class="mb-4 mt-2">
+                        <thead>
+                            <tr>
+                                <th>SL.No.</th>
+                                <th>Sch</th>
+                                <th>Link SRO</th>
+                                <th>Link</th>
+                                <th>Link</th>
+                                <th>Link Reg</th>
+                                <th>Link</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>234987</td>
+                                <td>Madhu</td>
+                                <td>234987</td>
+                                <td>1</td>
+                                <td>2021</td>
+                                <td>234987</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>349857</td>
+                                <td>Sudharshan</td>
+                                <td>349857</td>
+                                <td>2</td>
+                                <td>2021</td>
+                                <td>349857</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>948374</td>
+                                <td>Madhu</td>
+                                <td>948374</td>
+                                <td>3</td>
+                                <td>2020</td>
+                                <td>948374</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>350968</td>
+                                <td>Sudharshan</td>
+                                <td>350968</td>
+                                <td>2</td>
+                                <td>2021</td>
+                                <td>350968</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>359859</td>
+                                <td>Madhu</td>
+                                <td>359859</td>
+                                <td>1</td>
+                                <td>2021</td>
+                                <td>359859</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>359878</td>
+                                <td>Sudharshan</td>
+                                <td>359878</td>
+                                <td>2</td>
+                                <td>2020</td>
+                                <td>359878</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,48 @@
+@import '../colors.scss';
+
+.GOBOX{
+    background: bisque;
+    padding: 4px;
+    font-size: 14px;
+
+    span{
+        font-weight: 700;
+        margin-right: 4px;
+    }
+}
+
+.cBox{
+    display: flex;
+    padding: 4px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 14px;
+    margin: 8px 0;
+    font-weight: 600;
+    color: darkslategrey;
+
+
+    input {
+        margin-top: 4px;
+    }
+}
+
+.MT4{
+    margin: 8px 0px;
+    border: 1px solid rgb(252, 206, 149);
+}
+
+.Box{
+    display: flex;
+    flex-direction: column;
+    margin: 8px 64px 0px;
+
+    .title{
+        color: rgb(243, 159, 56);
+        font-weight: 700;
+    }
+}
+.rmMG{
+    margin: 8px 0px;
+}

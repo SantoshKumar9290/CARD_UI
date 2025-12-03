@@ -1,0 +1,71 @@
+@import "../colors.scss";
+
+%shared{
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    align-items: baseline;
+    margin: 16px;
+
+    & > div {
+        width: 24%;
+    }
+}
+
+.flex-box{
+    @extend %shared;
+}
+
+.flex-box1{
+    @extend %shared;
+    justify-content: center;
+
+    & > button {
+        margin-top: 2px;
+    }
+}
+
+.formStyle{
+    display: flex;
+    flex-direction: column;
+
+    button, button:disabled {
+        margin-top: 16px;
+        align-self: center;
+    }
+}
+
+.tabStyle{
+    margin: 12px;
+    display: flex;
+    overflow-x: auto; 
+    flex-direction: column;
+
+    thead{
+         background: lightsteelblue;
+    }
+
+    th,td{
+        vertical-align: middle;
+        font-size: 14px;
+    }
+
+    button, button:disabled {
+        margin-top: 16px;
+        align-self: center;
+    }
+
+    .borderGreen{
+        background: none !important; 
+        background-color: rgba(40, 167, 69, 0.4) !important;
+    }
+}
+
+.flex-item{
+    display: flex;
+    gap: 4px;
+
+    label {
+        color: $blue;
+    }
+}

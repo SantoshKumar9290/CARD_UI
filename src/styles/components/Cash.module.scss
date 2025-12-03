@@ -1,0 +1,17 @@
+@import '../colors.scss';
+
+.zeroDef{
+    color: $bootstrap-green !important;
+    font-weight: 600;
+}
+
+.redDef{
+    color: $warning-red !important;
+    font-weight: 700;
+}
+
+.title{
+    font-weight: 700;
+    color: $blue;
+    margin-bottom: 8px;
+}

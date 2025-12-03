@@ -1,0 +1,168 @@
+@import "../colors";
+
+.container {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow: hidden;
+    align-items: center;
+}
+
+
+.Messagebox {
+    width: 90%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 3rem;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 19px 28px rgba(0, 0, 0, 0.3), 0 10px 12px rgba(0, 0, 0, 0.22);
+}
+
+
+
+.header {
+    width: 100%;
+    height: 60px;
+    background-color: $tableheadBg;
+    display: flex;
+    padding-right: 1em;
+    justify-content: space-between;
+    align-items: center;
+    color: $white;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    
+    .letHeader {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .crossButton {
+        color: white;
+        cursor: pointer;
+    }
+    
+    .crossButton:hover{
+        color: $NavbarTextColor;
+    }
+    .text {
+        font-family: 'Noto Sans';
+        font-style: normal;
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 27px;
+        color: white;
+    }
+    
+}
+
+.message {
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 27px;
+    text-align: center;
+    // color: $titlecolor;
+    
+}
+.popupBox{
+    .crossIcon{
+        background: red;
+        color: $NavbarTextColor;
+        fill: aliceblue;
+        border-radius: 50%;
+        padding: 15px;
+        width: 60px;
+        height: 60px;
+        margin: 25px auto;
+    }
+    .SuccessImg{
+        margin: 22px 0;
+        display: block;
+    }
+}
+
+
+@media all and (min-width: 768px) and (max-width: 1023px) {
+    .Messagebox {
+        width: 55%;
+    }
+}
+@media (max-width: 767px) { 
+    .Messagebox {
+        width: 90%;
+    }
+}
+
+.popupPDFBody {
+    width: 90%;
+    height: 450px;
+    background-color:darkgray;
+    display: flex;
+    align-items: center;
+    margin: 20px auto auto;
+    flex-direction: column;
+    .popupInputs {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+.modalBody{
+    width: 100%;
+    overflow-y: scroll;
+    font-size: 14px;
+    color: black;
+    padding: 16px;
+}
+.btnCenter{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 16px;
+}
+.msgBox{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 16px 0px;
+    border: 1px solid #ef4f4f;
+    background: #ffcece;
+    padding: 4px;
+    color: #ef4f4f;
+    border-radius: 8px;
+
+}
+
+.listHead{
+    font-size: 16px;
+    font-weight: 600;
+    color: $blue;
+    margin-bottom: 2px;
+}
+
+.clTable {
+    td {
+        img {
+            height: 80px;
+            width: 80px;
+        }
+    }
+}
+
+// .autoHeight{
+//     height: auto !important;
+// }

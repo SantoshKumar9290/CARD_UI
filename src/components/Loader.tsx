@@ -1,0 +1,24 @@
+import React from 'react'
+import { useAppSelector, useAppDispatch } from '../redux/hooks';
+import Image from 'next/image';
+import styles from '../styles/components/Loader.module.scss';
+// import styles from '../../styles/components/Loader.module.scss';
+
+const Loader = () => {
+    const Loading = useAppSelector((state) => state.common.Loading);
+    
+    return (
+        <>
+            {Loading.enable ? <div className={styles.container} >
+                <div className={styles.loader}>
+                    <Image alt='' width={50} height={50} className={styles.image} src="/card/images/Loader.svg"></Image>
+                </div>
+                {Loading.message && 
+                <span className={styles.loaderMessage}>{Loading.message}</span>}
+            </div> : <div></div>}
+        </>
+    )
+
+}
+
+export default Loader;

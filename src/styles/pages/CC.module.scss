@@ -1,0 +1,130 @@
+ // .custom-bg {
+ //     background-image: linear-gradient(to left, #0f86aa, #0f86aa, #104e96, #07274b);
+ //   }
+
+ .popup {
+     position: fixed;
+     top: 60%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     background-color: rgba(243, 241, 241, 0.938);
+     color: rgb(14, 13, 13);
+     border-radius: 5px;
+     text-align: center;
+     padding: 10px 4px;
+     z-index: 1000;
+ }
+
+ .popupOverlay {
+     position: fixed;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     background-color: rgba(0, 0, 0, 0.5);
+     display: flex;
+     justify-content: center;
+     align-items: center;
+ }
+
+ .symbol {
+     font-size: 20px;
+     margin-bottom: 5px;
+ }
+
+//  @media(max-width:768px) {
+//      .registration {
+//          text-align: center;
+//      }
+//  }
+
+ @media(max-width:426px) {
+     .fetchbutton {
+         margin-right: 20px;
+         margin-bottom: 45px;
+     }
+ }
+
+//  .Footer_Footermain__TSz4E {
+//      background-color: #4E4E4E;
+//      max-width: 1440PX;
+//      font-size: 13px;
+//  }
+
+ .selectSearch {
+     word-wrap: normal;
+     text-transform: capitalize;
+ }
+
+//  .navbar-light {
+//      margin-top: 2px;
+
+//      background-image: linear-gradient(to left, #0f86aa, #0f86aa, #104e96, #07274b);
+//  }
+
+//  .navbar-nav .nav-link {
+//      color: white;
+//      padding: 1px 1px;
+//      margin: 0 0.1rem;
+//      font-size: 16px;
+//      transition: background-color 0.3s, color 0.3s;
+
+//  }
+
+//  .navbar-nav .nav-link.active {
+//      background-color: rgb(185, 226, 249);
+//      border: rgb(27, 111, 196);
+//      border-radius: 2px;
+//      color: white;
+//  }
+
+//  .nav-link:hover {
+//      background-color: white;
+//      border: rgb(27, 111, 196);
+//      border-radius: 2px;
+//  }
+
+ .textGradient {
+     background-image: linear-gradient(to left, #0f86aa, #0f86aa, #104e96, #07274b);
+     -webkit-background-clip: text;
+     background-clip: text;
+     color: transparent;
+     font-weight: bold;
+ }
+
+ .table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    
+  }
+  
+  .table th,
+  .table td {
+    padding: 12px 15px;
+    text-align: left;
+  }
+  
+  .table th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+  }
+  
+  .table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+  }
+  
+
+  .table tbody tr:hover {
+    background-color: #e0e0e0;
+  }
+
+  @media(max-width:426px){
+    .getdetailsbutton{
+      padding: 0;
+      margin-top: 10px;
+      display: flex;
+      justify-content: flex-end;
+    }
+    
+  }
